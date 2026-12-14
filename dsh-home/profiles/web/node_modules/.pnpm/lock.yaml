@@ -1,0 +1,22 @@
+lockfileVersion: '9.0'
+
+settings:
+  autoInstallPeers: false
+  excludeLinksFromLockfile: false
+
+importers:
+
+  .:
+    dependencies:
+      maodie-armor:
+        specifier: file:../../plugins/maodie-armor
+        version: file:../../plugins/maodie-armor
+
+packages:
+
+  maodie-armor@file:../../plugins/maodie-armor:
+    resolution: {directory: ../../plugins/maodie-armor, type: directory}
+
+snapshots:
+
+  maodie-armor@file:../../plugins/maodie-armor: {}
