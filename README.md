@@ -48,7 +48,7 @@ bash linux/start.sh
 
 仓库不含 246MB 的 DSH 桌面程序（GitHub 限制单文件 100MB），二选一：
 
-**方式 A（推荐，整包）**：到本仓库 **Releases** 下载 `小玖破甲3.0-win.zip`
+**方式 A（推荐，整包）**：到本仓库 **Releases** 下载 `xiaojiu-armor-3.0-win.zip`
 （内含 DSH 本体 + 预注入 dsh-home + 启动器），解压后双击 `启动小玖破甲.bat` 即用。
 
 **方式 B（自带 DSH）**：把 DeepSeek Harness Windows 便携版解压为 `DSH` 文件夹放到
